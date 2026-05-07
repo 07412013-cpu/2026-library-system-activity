@@ -3,7 +3,7 @@
 A simple OOP PHP library system.
 
 ## Author
-- YOUR NAME
+- deguzman
 
 ## Features
 - Add books
