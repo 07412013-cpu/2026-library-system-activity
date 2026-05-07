@@ -21,7 +21,7 @@ if($this->conn->connect_error){die("db error");}}
 function addBook($t,$a,$y,$g){
 $sql="INSERT INTO books(title,author,year,genre) VALUES('".$t."','".$a."',".$y.",'".$g."')";
 $this->conn->query($sql); return $this->conn->insert_id;}
-function getBook($id){
+function getBook($id)
 $sql="SELECT * FROM books WHERE book_id=".$id;
 $result=$this->conn->query($sql); return $result->fetch_assoc();}
 function borrowBook($sid,$bid,$days){
